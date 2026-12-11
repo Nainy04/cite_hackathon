@@ -66,5 +66,11 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Microphone access is required to record voice messages for AI detection.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Photo library access is required to select images for AI detection.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Camera access is required to capture images for AI detection.</string>
 </dict>
 </plist>

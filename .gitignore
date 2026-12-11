@@ -46,3 +46,10 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Local secrets & team debug tokens (never commit to GitHub)
+dart_defines.json
+*.local.json
+.env
+.env.*
+!.env.example
